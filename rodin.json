@@ -1,9 +1,14 @@
 {
   "otaVersion": "CPH2811_11.C.40_1400_202701012037",
   "name": "rodincos V2.1",
-  "title": "Ядро meowcosv1.3",
-  "page": "https://github.com/meowqzx/cos17-ota",
+  "title": "New kernel meowcosv1.3",
+  "page": "https://meowqzx.github.io/cos17-ota/?v=2.1",
   "securityPatch": "2026-11-01",
+  "changes": [
+    "KernelSU-Next 3.5.0",
+    "Correct memory fragmentation accounting",
+    "No more needless kernel warnings at boot"
+  ],
   "packages": [
     {
       "from": "CPH2811_11.C.40_1400_202610261632",
