@@ -7,11 +7,11 @@
   "packages": [
     {
       "from": "CPH2811_11.C.40_1400_202610261632",
-      "url": "https://github.com/meowqzx/cos17-ota/releases/download/v2.2/rodincos-v2.2-from-v2.zip",
-      "size": 3498030,
-      "md5": "ed5fd4de48787bdd82560cb2259ce909",
-      "streaming": "payload.bin:41:3496315,payload_properties.txt:3496408:482,metadata:3496949:859",
-      "metadataHash": "2eb4efc12f3282ac6aaea84d7c795d4d989951dd9d6e7aa02d764b30577cb126",
+      "url": "https://github.com/meowqzx/cos17-ota/releases/download/v2.2/rodincos-v2.2-r2-from-v2.zip",
+      "size": 3498011,
+      "md5": "91310704b6dae63f1206b171992221f5",
+      "streaming": "payload.bin:41:3496315,payload_properties.txt:3496408:482,metadata:3496949:840",
+      "metadataHash": "c56d52aa97abc358582477151f7637c4d5e14e69c36ed75caa56e49a15f8fff5",
       "headers": [
         "FILE_HASH=qnwnCyEAtANArhEvLl2bpPJmqy/X26c3OQslRYdhCN8=",
         "FILE_SIZE=3496315",
@@ -31,11 +31,11 @@
       ]
     },
     {
-      "url": "https://github.com/meowqzx/cos17-ota/releases/download/v2.2/rodincos-v2.2-from-v2.zip",
-      "size": 3498030,
-      "md5": "ed5fd4de48787bdd82560cb2259ce909",
-      "streaming": "payload.bin:41:3496315,payload_properties.txt:3496408:482,metadata:3496949:859",
-      "metadataHash": "2eb4efc12f3282ac6aaea84d7c795d4d989951dd9d6e7aa02d764b30577cb126",
+      "url": "https://github.com/meowqzx/cos17-ota/releases/download/v2.2/rodincos-v2.2-r2-from-v2.zip",
+      "size": 3498011,
+      "md5": "91310704b6dae63f1206b171992221f5",
+      "streaming": "payload.bin:41:3496315,payload_properties.txt:3496408:482,metadata:3496949:840",
+      "metadataHash": "c56d52aa97abc358582477151f7637c4d5e14e69c36ed75caa56e49a15f8fff5",
       "headers": [
         "FILE_HASH=qnwnCyEAtANArhEvLl2bpPJmqy/X26c3OQslRYdhCN8=",
         "FILE_SIZE=3496315",
