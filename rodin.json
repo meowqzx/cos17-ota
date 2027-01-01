@@ -1,5 +1,34 @@
 {
-  "otaVersion": "CPH2811_11.C.40_1400_202610261632",
-  "name": "rodincos V2",
-  "packages": []
+  "otaVersion": "CPH2811_11.C.40_1400_202701012037",
+  "name": "rodincos V2.1",
+  "title": "Ядро meowcosv1.3",
+  "page": "https://github.com/meowqzx/cos17-ota",
+  "securityPatch": "2026-11-01",
+  "packages": [
+    {
+      "from": "CPH2811_11.C.40_1400_202610261632",
+      "url": "https://github.com/meowqzx/cos17-ota/releases/download/v2.1/rodincos-v2.1-from-v2.zip",
+      "size": 2869586,
+      "md5": "374e072b893793cddeae5682c909fbaf",
+      "streaming": "payload.bin:41:2867871,payload_properties.txt:2867964:482,metadata:2868505:859",
+      "metadataHash": "b03d9c01d06b6afdf9db89b9025cbacdc456010eb5a8848d6aab0c0df3212dac",
+      "headers": [
+        "FILE_HASH=wbj99hmvedZlG5Pcoe7QLVCLDtz2e6X/PDKKDqZymQA=",
+        "FILE_SIZE=2867871",
+        "METADATA_HASH=NLZBN4g3/3enQfqBGCNINUygFPJ8C2/GUUN/BaZlWMg=",
+        "METADATA_SIZE=510702",
+        "android_version=17",
+        "forbid_ota_local_update=false",
+        "ota_root_or_debug=false",
+        "oplus_update_engine_verify_disable=0",
+        "ota_target_version=CPH2811_11.C.40_1400_202701012037",
+        "oplus_rom_version=V17.0.0",
+        "security_patch=2026-11-01",
+        "security_patch_vendor=2026-11-01",
+        "oplus_separate_soft=25235",
+        "mainline_version=371559000",
+        "oplus_disable_predetect=yes"
+      ]
+    }
+  ]
 }
