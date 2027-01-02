@@ -3,7 +3,10 @@
   "name": "rodincos V3.1",
   "title": "What is new",
   "changes": [
-    "The first update over the air"
+    "First OTA update: a test of the new update system",
+    "No other changes inside, only the version number",
+    "Experimental: back up your data before updating",
+    "If something goes wrong, tell us in the channel"
   ],
   "page": "https://meowqzx.github.io/cos17-ota/?v=v3.1",
   "securityPatch": "2026-11-01",
